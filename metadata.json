@@ -1,0 +1,6 @@
+{
+  "name": "Keydeck",
+  "description": "Smart on-screen keyboard with built-in clipboard manager, calculator, snippets, text transforms, unit converter, and symbols.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
